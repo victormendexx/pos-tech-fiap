@@ -1,0 +1,32 @@
+Domínio:
+
+  "O Domínio da Escola Primária é a educação de crianças e adolescentes" - é o principal do negócio
+
+  Subdomínios Principais:
+
+    "Subdomínios Principais são os negócios que o diferenciam dos outros no mercado"
+
+    "O Subdomínio Principal da Azul são os voos"
+
+  Subdomínios Genéricos:
+
+    "O Subdomínio Genérico é o conjunto de processos que são comuns no mercado.
+
+    - naturalmente complexos
+    - difíceis de implementar
+    - (mas) não apresentam vantagem para o negócio
+    - não diferenciam o produto ou serviço da empresa
+
+    "Um Subdomínio Genérico da Escola Primária é a criptografia aplicada aos dados"
+
+  Subdomínios de Suporte:
+
+    "O Subdomínio de Suporte apoia o negócio da empresa e complementa o que o Subdomínio Principal faz"
+
+    - lógica simples
+    - operações básicas
+    - CRUDS
+
+    "Um Subdomínio de Suporte da Azul é o cadastro de pessoas no seu portal"
+
+  E para seguir com o trabalho de Desenvolvedor, a pessoa que vai nos ajudar a entender as regras de negócio são os Domain Experts. Através de conversas com estes indivíduos que devemos desenhas as regras e os comportamentos do software
