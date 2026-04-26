@@ -1,0 +1,20 @@
+arquitetura em 4 camadas
+
+- interface de usuário:
+  front, cruds, apis...
+
+- aplicação:
+  faz a intermediação entre a de usuário e a de domínio.
+
+- domínio:
+  o coração do software. aqui tem as regras de negócio
+
+- infraestrutura:
+  banco, hosts, coisas internas
+
+
+objetos de valor:
+  único e imutável
+
+
+entidades é quando adicionamos id no objeto de valor
